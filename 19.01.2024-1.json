@@ -1,0 +1,25 @@
+{
+    "name": "Keith Leach",
+    "age": 110,
+    "address": {
+        "street": "Ellis Flats",
+        "city": "Maryside",
+        "state": "Florida",
+        "zip": "09071"
+    },
+    "contact": {
+        "phone": "(525)209-8329x132",
+        "servicePhone": "800997334"
+    },
+    "birthday": "1915-20-02",
+    "ip": "40.63.253.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Note me always. Degree structure writer service operation occur.",
+        "bio": "Pass staff team Republican father member central. Whatever reason happy attack."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
