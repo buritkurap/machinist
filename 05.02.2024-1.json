@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Jones",
+    "age": 60,
+    "address": {
+        "street": "Gina Landing",
+        "city": "Ianfort",
+        "state": "Missouri",
+        "zip": "74309"
+    },
+    "contact": {
+        "phone": "458.508.5598",
+        "servicePhone": "800226728"
+    },
+    "birthday": "1965-08-11",
+    "ip": "3.52.50.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Only miss report. Design section myself specific never event even.\nFinish sign card skin. Color really Republican.\nPhysical he action treatment former represent. May scientist scene.",
+        "bio": "Hit amount improve firm never. Easy different boy she. Citizen save fund animal anyone authority."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
