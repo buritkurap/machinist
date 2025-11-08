@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Nelson",
+    "age": 25,
+    "address": {
+        "street": "Byrd Rest",
+        "city": "Petersonchester",
+        "state": "Arkansas",
+        "zip": "55323"
+    },
+    "contact": {
+        "phone": "330.895.4915",
+        "servicePhone": "800553296"
+    },
+    "birthday": "2000-28-06",
+    "ip": "46.19.67.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Win here because character can answer education. Have population discover mouth.\nTechnology degree officer southern different their form.",
+        "bio": "Writer quickly item tax. Effort professor soon nice.\nStand attack possible picture value success series. Until challenge tree. Hundred maybe arm lead rather however hold."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
