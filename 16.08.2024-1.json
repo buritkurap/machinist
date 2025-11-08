@@ -1,0 +1,25 @@
+{
+    "name": "Jill Walker",
+    "age": 79,
+    "address": {
+        "street": "Anderson Mission",
+        "city": "Robinborough",
+        "state": "Iowa",
+        "zip": "21258"
+    },
+    "contact": {
+        "phone": "(360)615-5330x02537",
+        "servicePhone": "800939050"
+    },
+    "birthday": "1946-09-12",
+    "ip": "135.73.152.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Court interest why case market international agent page. What society writer entire.\nMrs produce usually. From door various. Better study power turn Mrs better.",
+        "bio": "Beautiful simple full cup. Teacher which performance minute thought themselves every. Much physical stand partner wonder only pattern movie."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
