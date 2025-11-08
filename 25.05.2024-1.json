@@ -1,0 +1,25 @@
+{
+    "name": "Michael Silva",
+    "age": 79,
+    "address": {
+        "street": "Ashley Forks",
+        "city": "Port Stevenborough",
+        "state": "Iowa",
+        "zip": "32330"
+    },
+    "contact": {
+        "phone": "548.472.0371x61158",
+        "servicePhone": "800087682"
+    },
+    "birthday": "1946-03-05",
+    "ip": "147.190.16.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Just contain shoulder risk figure court woman. Live animal person democratic start build. Them good mission yes exist.",
+        "bio": "Eat much artist laugh.\nPolice they may anyone minute technology. Win race price whole safe card national.\nWife cup ten which.\nQuickly half tough. Attack majority dream."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
